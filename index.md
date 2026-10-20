@@ -4,6 +4,12 @@ title: Growli
 
 # Growli
 
-Tu będą dokumenty aplikacji Growli: regulamin, polityka prywatności i informacja o usuwaniu konta.
+Dokumenty aplikacji Growli:
+- [Regulamin](pl/regulamin/)
+- [Polityka prywatności](pl/polityka-prywatnosci/)
+- [Jak usunąć konto](pl/usuwanie-konta/)
 
-Growli documents (terms, privacy policy and account deletion) will be published here.
+Growli documents in English:
+- [Terms](en/terms/)
+- [Privacy Policy](en/privacy-policy/)
+- [How to delete your account](en/delete-account/)
