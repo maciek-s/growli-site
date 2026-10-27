@@ -6,12 +6,12 @@ lang: pl
 
 # Jak usunąć konto Growli
 
-Aplikacja **Growli**, twórca: **Maciej Siadkowski**.
+Aplikacja Growli, twórca: Maciej Siadkowski.
 
 ## W aplikacji
 
 1. Otwórz Growli.
-2. Wejdź w **Więcej → Usuń konto**.
+2. Wejdź w Więcej → Usuń konto.
 3. Potwierdź usunięcie.
 
 ## Bez aplikacji
@@ -21,14 +21,15 @@ Napisz z adresu e-mail, którym logujesz się do Growli, na **maciek.siadkowski@
 ## Co usuwamy
 
 - Twoje konto i ustawienia.
-- Profile dzieci, do których tylko Ty masz dostęp, razem z ich danymi: pomiarami, kamieniami milowymi i notatkami.
-- Jeśli profil dziecka jest udostępniony innym opiekunom, zostaje u nich, a rolę twórcy przejmuje opiekun, który dołączył najwcześniej.
+- Profile dzieci, które utworzysz, razem z ich danymi: pomiarami, kamieniami milowymi, zrobionymi zabawami i notatkami. Profile znikają także u osób, którym je udostępnisz. Aplikacja ostrzega o tym przed usunięciem.
+- Kody zaproszeń, które utworzysz.
+- **Rejestr zgód:** informację, kiedy zaakceptowano regulamin i wyrażono lub wycofano zgodę.
 
-## Co zostaje i jak długo
+## Co zostaje
 
-- **Rejestr zgód:** informacja, kiedy zaakceptowano regulamin i wyrażono lub wycofano zgodę, przez okres przedawnienia roszczeń.
-- **Kopie zapasowe:** usunięte dane znikają z nich po cyklu rotacji, najpóźniej po 30 dniach.
+- Z profili dzieci udostępnionych Ci przez inne osoby po prostu znikasz. Wpisy, które do nich dodasz, zostają przy dziecku i znikają razem z jego profilem.
+- **Kopie zapasowe:** w czasie testów beta nie robimy kopii zapasowych.
 
 ## Usunięcie danych jednego dziecka bez usuwania konta
 
-W aplikacji wejdź w **Więcej → Prywatność i zgody**, wybierz dziecko i wycofaj zgodę. Usuniemy profil tego dziecka razem z jego danymi, a konto zostanie.
+W aplikacji wejdź w Więcej → Prywatność i zgody, wybierz dziecko i wycofaj zgodę. Usuniemy profil tego dziecka razem z jego danymi u wszystkich osób, które miały do niego dostęp. Twoje konto zostanie. Zgodę wycofuje twórca profilu. Jeśli profil udostępniła Ci inna osoba, możesz z niego wyjść.

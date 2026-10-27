@@ -6,13 +6,13 @@ lang: en
 
 # Growli Privacy Policy
 
-Effective from 20 October 2026. The Polish version is binding; this is a translation.
+Effective from 27 October 2026. Previous version: 20 October 2026. The Polish version is binding; this is a translation.
 
 ## In short
 
 - We collect only what the diary needs: your account and the child data you enter.
 - We process data about your child's health and development only with your explicit consent, given separately for each child. You can withdraw consent in the app at any time.
-- We store data on servers in the European Union, in Frankfurt.
+- We store data on servers in the European Union, in Ireland.
 - We show no ads, sell no data and do no profiling. Growli does not assess your child's development or health.
 
 ## Who is responsible for your data
@@ -25,29 +25,29 @@ Questions about your data: **maciek.siadkowski@gmail.com**.
 
 | Data | Why | Legal basis |
 |---|---|---|
-| **Account:** email address and Google account ID, display name, app language, account creation date | signing in and running the app | contract, i.e. the Terms (Art. 6(1)(b) GDPR) |
-| **Child data:** first name or nickname, date of birth, due date if the child was born early, sex, and measurements, marked milestones and notes if you use them | keeping the diary, corrected age, WHO growth charts that differ for girls and boys | your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR) |
+| **Account:** email address and Google account ID, first name (your first name from your Google account, editable in the app), app language, settings, account creation date | signing in, running the app, showing your name to people you share a child's profile with | contract, i.e. the Terms (Art. 6(1)(b) GDPR) |
+| **Child data:** first name or nickname, date of birth, due date and week of pregnancy at birth if the child was born early, sex, and measurements, marked milestones, activities done (day and time) and notes if you use them | keeping the diary, corrected age, growth charts that differ for girls and boys, a shared diary with the people you share the profile with | your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR) |
+| **Sharing:** invitation codes (we store only a hash), who used a code and when, the number of code attempts | letting the people you invite join a child's profile, protection against guessing codes | contract (Art. 6(1)(b) GDPR) and our legitimate interest in security (Art. 6(1)(f) GDPR) |
 | **Consent register:** which text version, when, on which platform, in which app version and language the Terms were accepted or consent was given or withdrawn | showing that consent was given or withdrawn | the duty to demonstrate consent (Art. 7(1) with Art. 6(1)(c) GDPR) |
 | **Technical data:** IP address and server logs when you connect | security and running the service | our legitimate interest (Art. 6(1)(f) GDPR) |
 
 We treat the whole child profile as health data, including the name and date of birth, because together with measurements they say something about the child's health and development.
 
-**We collect no crash reports and no usage statistics.** If we ever add them, it will only be with your separate consent, which you can switch off in the app.
+We collect no crash reports and no usage statistics, and the app contains no tools for them. If we ever add them, it will only be with your separate consent, which you can switch off in the app.
 
 ## Where the data comes from
 
-From you. Google gives us your email address and account ID when you sign in with Google.
+From you. Google gives us your email address, account ID and name when you sign in with Google. You see the name of another person with access to the same child because that person joined the profile.
 
 ## Do you have to provide data
 
-An account is needed to use the app. Child data and consent are voluntary, but the diary does not work without them.
+An account is needed to use the app. Child data and consent are voluntary, but the diary and the content for your child's age do not work without them.
 
 ## Who receives the data
 
-- **People you share a child's profile with**, once that feature is available.
-- **Supabase** (Supabase Pte. Ltd., Singapore): database and sign-in. We store data in the EU region (Frankfurt, Germany). Supabase processes it on our behalf under a data processing agreement with the European Commission's standard contractual clauses.
+- **People you share a child's profile with** using an invitation code. They see the child's data, the diary entries and the names of the people with access. You see their names. The profile's creator can remove access, and anyone can leave the profile.
+- **Supabase** (Supabase Pte. Ltd., Singapore): database and sign-in. We store data in the EU region (Ireland). Supabase processes it on our behalf under a data processing agreement with the European Commission's standard contractual clauses.
 - **Google:** signing in with a Google account. Google is a separate controller of the sign-in data, under its own privacy policy.
-- **Apple and Google as app stores**, under their own rules, when you download the app.
 
 We do not sell data or share it for marketing.
 
@@ -58,9 +58,11 @@ We store child data in the EU. Supabase is based in Singapore, so any access fro
 ## How long we keep data
 
 - **Account:** until you delete it.
-- **Child data:** until you withdraw consent, delete the child's profile or delete your account.
-- **Backups:** deleted data leaves the backups after their rotation cycle, within 30 days at the latest.
-- **Consent register:** while the account exists, and after that for the limitation period for claims.
+- **Child data:** until consent is withdrawn, the child's profile is deleted, or the profile creator's account is deleted.
+- Entries you add to the diary of a child someone shared with you stay with the child when you leave the profile or delete your account. They are deleted together with the child's profile.
+- Invitation codes (code hash, who used it and when): up to 30 days after the code expires, or earlier if you delete the child's profile or the account of the person who created the code. A code works for 48 hours at most. Code attempts: about an hour, as they only serve the attempt limit.
+- **Backups:** during the beta we make no backups.
+- **Consent register:** while the account exists; deleting the account also deletes the register. Records of consent and withdrawal for a child whose profile was deleted stay until the account is deleted.
 - **Server logs:** up to 90 days.
 
 ## Your rights
@@ -70,25 +72,34 @@ You have the right to:
 - have it corrected;
 - have it deleted;
 - restrict processing;
-- data portability: in the app, More → Privacy and consents → Download my data;
+- **data portability:** in the app, More → Privacy and consents → Download my data;
 - object to processing based on our legitimate interest;
-- **withdraw consent at any time:** in the app, More → Privacy and consents, or in the child's profile.
+- withdraw consent at any time: in the app, More → Privacy and consents, or in the child's profile.
 
-Withdrawing consent does not affect the lawfulness of processing before the withdrawal. After withdrawal we delete the child's profile with its data. Your account stays.
+Withdrawing consent does not affect the lawfulness of processing before the withdrawal. Consent for a child's data is given and withdrawn by the creator of the child's profile. After withdrawal we delete the child's profile with its data for everyone who had access to it. Your account stays. A person the profile was shared with can leave it at any time.
 
-You can also write to **maciek.siadkowski@gmail.com** about anything. We reply within one month.
+You can also write to **maciek.siadkowski@gmail.com** about anything. We will reply within one month.
 
-You can lodge a complaint with the Polish data protection authority, Prezes Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl), or with the authority in your EU country.
+You can lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warsaw, Poland, uodo.gov.pl).
 
 ## Deleting your account
 
-In the app: More → Delete account. You can also ask by email. Details: [How to delete your account](../delete-account/).
+In the app: More → Delete account. You can also ask for deletion by email. Deleting your account deletes the child profiles you created, with their data, also for the people you shared them with. The app warns you about this before deletion. You simply disappear from profiles other people shared with you. Details: [How to delete your account](../delete-account/).
+
+## Notifications
+
+If you switch it on, your phone shows a reminder on the day new content for your child's age begins (every week up to week 12, then less often). The phone creates the notification itself, without our server, and it contains neither your child's name nor any health data. The switch, the time and the dates of the reminders stay on your phone; we don't send anything about them. You can switch it off in the app or in the system settings.
+
+## Beta testing
+
+During the beta you get the app from us directly, not from an app store. You send feedback about the app to **maciek.siadkowski@gmail.com**. Please do not include your child's data in it.
 
 ## Security
 
 - The connection to the server is encrypted.
 - Only people with access to a child's profile can see the child's data. Access rules in the database enforce this.
-- Child data never goes into logs or reports.
+- Child data does not go into logs or reports.
+- Invitation codes are single-use, valid for 48 hours, and the number of attempts is limited.
 
 ## Children
 
@@ -100,4 +111,4 @@ We make no automated decisions and do no profiling. Growli is not a medical devi
 
 ## Changes to this policy
 
-We will tell you about important changes in the app before they take effect. Earlier versions are in the [change history](https://github.com/maciek-s/growli-site/commits/main).
+We will tell you about significant changes in the app before they take effect. Previous versions are in the change history.

@@ -6,12 +6,12 @@ lang: en
 
 # How to delete your Growli account
 
-App: **Growli**, developer: **Maciej Siadkowski**.
+App: Growli, developer: Maciej Siadkowski.
 
 ## In the app
 
 1. Open Growli.
-2. Go to **More → Delete account**.
+2. Go to More → Delete account.
 3. Confirm the deletion.
 
 ## Without the app
@@ -21,14 +21,15 @@ Write from the email address you sign in to Growli with to **maciek.siadkowski@g
 ## What we delete
 
 - Your account and settings.
-- Profiles of children that only you have access to, together with their data: measurements, milestones and notes.
-- If a child's profile is shared with other carers, it stays with them, and the carer who joined first becomes its creator.
+- The child profiles you created, together with their data: measurements, milestones, activities done and notes. The profiles are deleted for the people you shared them with too. The app warns you about this before deletion.
+- The invitation codes you created.
+- **The consent register:** when the Terms were accepted and consent was given or withdrawn.
 
-## What we keep and for how long
+## What stays
 
-- **Consent register:** when the Terms were accepted and consent was given or withdrawn, for the limitation period for claims.
-- **Backups:** deleted data leaves them after their rotation cycle, within 30 days at the latest.
+- You simply disappear from child profiles other people shared with you. Entries you added to them stay with the child and are deleted together with the child's profile.
+- **Backups:** during the beta we make no backups.
 
 ## Deleting one child's data without deleting the account
 
-In the app, go to **More → Privacy and consents**, choose the child and withdraw consent. We delete that child's profile together with its data, and your account stays.
+In the app, go to More → Privacy and consents, choose the child and withdraw consent. We delete that child's profile together with its data for everyone who had access to it. Your account stays. Consent is withdrawn by the profile's creator. If someone else shared the profile with you, you can leave it.
