@@ -6,7 +6,7 @@ lang: pl
 
 # Regulamin Growli
 
-Obowiązuje od 20 października 2026.
+Obowiązuje od 1 stycznia 2027. Poprzednia wersja: 20 października 2026.
 
 ## 1. Kto świadczy usługę
 
@@ -15,7 +15,7 @@ Growli prowadzi Maciej Siadkowski w ramach jednoosobowej działalności gospodar
 ## 2. Czym jest Growli
 
 Growli to aplikacja mobilna na Androida i iOS dla rodziców i opiekunów małych dzieci. Pozwala:
-- prowadzić dziennik dziecka: profil, pomiary, kamienie milowe, notatki;
+- prowadzić dziennik dziecka: profil, pomiary, kamienie milowe i zrobione zabawy;
 - czytać ogólne informacje o rozwoju dla wieku dziecka, ze źródłami;
 - korzystać z propozycji zabaw dla wieku.
 

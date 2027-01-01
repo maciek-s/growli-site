@@ -6,7 +6,7 @@ lang: en
 
 # Growli Terms
 
-Effective from 20 October 2026. The Polish version is binding; this is a translation.
+Effective from 1 January 2027. Previous version: 20 October 2026. The Polish version is binding; this is a translation.
 
 ## 1. Who provides the service
 
@@ -15,7 +15,7 @@ Growli is run by Maciej Siadkowski, a sole trader trading as Maciej Siadkowski, 
 ## 2. What Growli is
 
 Growli is a mobile app for Android and iOS for parents and carers of young children. It lets you:
-- keep a diary of your child: profile, measurements, milestones, notes;
+- keep a diary of your child: profile, measurements, milestones and activities done;
 - read general information about development for your child's age, with sources;
 - use play ideas for the age.
 

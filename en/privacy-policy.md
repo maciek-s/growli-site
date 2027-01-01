@@ -78,7 +78,7 @@ You have the right to:
 - object to processing based on our legitimate interest;
 - withdraw consent at any time: in the app, More → Privacy and consents, or in the child's profile.
 
-Withdrawing consent does not affect the lawfulness of processing before the withdrawal. Consent for a child's data is given and withdrawn by the creator of the child's profile. After withdrawal we delete the child's profile with its data for everyone who had access to it. Your account stays. A person the profile was shared with can leave it at any time.
+Withdrawing consent does not affect the lawfulness of processing before the withdrawal. Consent for a child's data is given and withdrawn by the creator of the child's profile. The creator also changes the child's name, dates and sex. If you see a mistake there, ask them to correct it or write to us. After withdrawal we delete the child's profile with its data for everyone who had access to it. Your account stays. A person the profile was shared with can leave it at any time.
 
 You can also write to **maciek.siadkowski@gmail.com** about anything. We will reply within one month.
 

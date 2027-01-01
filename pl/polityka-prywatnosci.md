@@ -78,7 +78,7 @@ Masz prawo do:
 - sprzeciwu wobec przetwarzania na podstawie naszego uzasadnionego interesu;
 - wycofania zgody w każdej chwili: w aplikacji Więcej → Prywatność i zgody albo w profilu dziecka.
 
-Wycofanie zgody nie zmienia tego, że przetwarzanie przed wycofaniem było zgodne z prawem. Zgodę na dane dziecka wyraża i wycofuje twórca profilu dziecka. Po wycofaniu usuwamy profil dziecka razem z jego danymi u wszystkich osób, które miały do niego dostęp. Twoje konto zostaje. Osoba, której udostępniono profil, może z niego w każdej chwili wyjść.
+Wycofanie zgody nie zmienia tego, że przetwarzanie przed wycofaniem było zgodne z prawem. Zgodę na dane dziecka wyraża i wycofuje twórca profilu dziecka. Imię, daty i płeć dziecka też zmienia twórca profilu. Jeśli widzisz w nich błąd, poproś go o poprawkę albo napisz do nas. Po wycofaniu usuwamy profil dziecka razem z jego danymi u wszystkich osób, które miały do niego dostęp. Twoje konto zostaje. Osoba, której udostępniono profil, może z niego w każdej chwili wyjść.
 
 Z każdą sprawą możesz też napisać na **maciek.siadkowski@gmail.com**. Odpowiemy w ciągu miesiąca.
 
