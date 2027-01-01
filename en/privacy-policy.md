@@ -6,7 +6,7 @@ lang: en
 
 # Growli Privacy Policy
 
-Effective from 27 October 2026. Previous version: 20 October 2026. The Polish version is binding; this is a translation.
+Effective from 1 January 2027. Previous version: 27 October 2026. The Polish version is binding; this is a translation.
 
 ## In short
 
@@ -26,7 +26,8 @@ Questions about your data: **maciek.siadkowski@gmail.com**.
 | Data | Why | Legal basis |
 |---|---|---|
 | **Account:** email address and Google account ID, first name (your first name from your Google account, editable in the app), app language, settings, account creation date | signing in, running the app, showing your name to people you share a child's profile with | contract, i.e. the Terms (Art. 6(1)(b) GDPR) |
-| **Child data:** first name or nickname, date of birth, due date and week of pregnancy at birth if the child was born early, sex, and measurements, marked milestones, activities done (day and time) and notes if you use them | keeping the diary, corrected age, growth charts that differ for girls and boys, a shared diary with the people you share the profile with | your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR) |
+| **Child data:** first name or nickname, date of birth, due date and week of pregnancy at birth if the child was born early, sex, and measurements, marked milestones and activities done (day and time) | keeping the diary, corrected age, growth charts that differ for girls and boys, a shared diary with the people you share the profile with | your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR) |
+| **Saved articles and activities:** what you save for later and when | the “Saved” list on your account; people you share a child's profile with do not see it | contract, i.e. the Terms (Art. 6(1)(b) GDPR) |
 | **Sharing:** invitation codes (we store only a hash), who used a code and when, the number of code attempts | letting the people you invite join a child's profile, protection against guessing codes | contract (Art. 6(1)(b) GDPR) and our legitimate interest in security (Art. 6(1)(f) GDPR) |
 | **Consent register:** which text version, when, on which platform, in which app version and language the Terms were accepted or consent was given or withdrawn | showing that consent was given or withdrawn | the duty to demonstrate consent (Art. 7(1) with Art. 6(1)(c) GDPR) |
 | **Technical data:** IP address and server logs when you connect | security and running the service | our legitimate interest (Art. 6(1)(f) GDPR) |
@@ -58,10 +59,11 @@ We store child data in the EU. Supabase is based in Singapore, so any access fro
 ## How long we keep data
 
 - **Account:** until you delete it.
+- **Saved articles and activities:** until you remove them from the “Saved” list or delete your account.
 - **Child data:** until consent is withdrawn, the child's profile is deleted, or the profile creator's account is deleted.
 - Entries you add to the diary of a child someone shared with you stay with the child when you leave the profile or delete your account. They are deleted together with the child's profile.
 - Invitation codes (code hash, who used it and when): up to 30 days after the code expires, or earlier if you delete the child's profile or the account of the person who created the code. A code works for 48 hours at most. Code attempts: about an hour, as they only serve the attempt limit.
-- **Backups:** during the beta we make no backups.
+- **Backups:** Supabase makes a daily backup of the database and keeps it for up to 7 days. Data you delete disappears from the backups within that time at the latest.
 - **Consent register:** while the account exists; deleting the account also deletes the register. Records of consent and withdrawal for a child whose profile was deleted stay until the account is deleted.
 - **Server logs:** up to 90 days.
 

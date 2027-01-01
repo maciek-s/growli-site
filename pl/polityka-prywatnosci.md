@@ -6,7 +6,7 @@ lang: pl
 
 # Polityka prywatności Growli
 
-Obowiązuje od 27 października 2026. Poprzednia wersja: 20 października 2026.
+Obowiązuje od 1 stycznia 2027. Poprzednia wersja: 27 października 2026.
 
 ## Najważniejsze w skrócie
 
@@ -26,7 +26,8 @@ Pytania o dane: **maciek.siadkowski@gmail.com**.
 | Dane | Po co | Podstawa prawna |
 |---|---|---|
 | **Konto:** adres e-mail i identyfikator konta Google, imię (pierwsze imię z konta Google, możesz je zmienić w aplikacji), język aplikacji, ustawienia, data utworzenia konta | logowanie, działanie aplikacji, pokazanie Twojego imienia osobom, z którymi dzielisz profil dziecka | umowa, czyli regulamin (art. 6 ust. 1 lit. b RODO) |
-| **Dane dziecka:** imię lub pseudonim, data urodzenia, termin porodu i tydzień ciąży przy porodzie, jeśli dziecko urodziło się przed terminem, płeć, a także pomiary, zaznaczone kamienie milowe, zrobione zabawy (dzień i godzina) i notatki, jeśli z nich korzystasz | prowadzenie dziennika, wiek skorygowany, siatki wzrostu osobne dla dziewczynek i chłopców, wspólny dziennik z osobami, którym udostępnisz profil | Twoja wyraźna zgoda (art. 9 ust. 2 lit. a i art. 6 ust. 1 lit. a RODO) |
+| **Dane dziecka:** imię lub pseudonim, data urodzenia, termin porodu i tydzień ciąży przy porodzie, jeśli dziecko urodziło się przed terminem, płeć, a także pomiary, zaznaczone kamienie milowe i zrobione zabawy (dzień i godzina) | prowadzenie dziennika, wiek skorygowany, siatki wzrostu osobne dla dziewczynek i chłopców, wspólny dziennik z osobami, którym udostępnisz profil | Twoja wyraźna zgoda (art. 9 ust. 2 lit. a i art. 6 ust. 1 lit. a RODO) |
+| **Zapisane artykuły i zabawy:** co i kiedy zapiszesz na później | lista „Zapisane” na Twoim koncie; osoby, z którymi dzielisz profil dziecka, jej nie widzą | umowa, czyli regulamin (art. 6 ust. 1 lit. b RODO) |
 | **Udostępnianie:** kody zaproszeń (przechowujemy tylko ich skrót), kto i kiedy użył kodu, liczba prób wpisania kodu | dołączanie bliskich do profilu dziecka, ochrona przed zgadywaniem kodów | umowa (art. 6 ust. 1 lit. b RODO) i nasz prawnie uzasadniony interes w bezpieczeństwie (art. 6 ust. 1 lit. f RODO) |
 | **Rejestr zgód:** która wersja tekstu, kiedy, na jakiej platformie, w jakiej wersji aplikacji i w jakim języku zaakceptowano regulamin albo wyrażono lub wycofano zgodę | wykazanie, że zgodę wyrażono lub wycofano | obowiązek wykazania zgody (art. 7 ust. 1 w związku z art. 6 ust. 1 lit. c RODO) |
 | **Dane techniczne:** adres IP i logi serwera przy połączeniu | bezpieczeństwo i działanie usługi | nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO) |
@@ -58,10 +59,11 @@ Dane dziecka przechowujemy w UE. Supabase ma siedzibę w Singapurze, więc ewent
 ## Jak długo przechowujemy dane
 
 - **Konto:** do jego usunięcia.
+- **Zapisane artykuły i zabawy:** do usunięcia ich z listy „Zapisane” albo usunięcia konta.
 - **Dane dziecka:** do wycofania zgody, usunięcia profilu dziecka albo usunięcia konta twórcy profilu.
 - Wpisy, które dodajesz do dziennika dziecka udostępnionego Ci przez inną osobę, zostają przy dziecku, gdy wyjdziesz z profilu albo usuniesz konto. Znikają razem z profilem dziecka.
 - Kody zaproszeń (skrót kodu, kto i kiedy go użył): najwyżej 30 dni od końca ważności kodu, a wcześniej, jeśli usuniesz profil dziecka albo konto osoby, która utworzyła kod. Kod działa najwyżej 48 godzin. Próby wpisania kodu: około godziny, bo służą tylko do limitu prób.
-- **Kopie zapasowe:** w czasie testów beta nie robimy kopii zapasowych.
+- **Kopie zapasowe:** Supabase robi codzienną kopię bazy i trzyma ją najwyżej 7 dni. Dane, które usuniesz, znikają z kopii najpóźniej po tym czasie.
 - **Rejestr zgód:** przez czas istnienia konta; usunięcie konta usuwa też rejestr. Wpisy o zgodzie i jej wycofaniu dla dziecka, którego profil usunięto, zostają do usunięcia konta.
 - **Logi serwera:** najwyżej 90 dni.
 

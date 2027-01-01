@@ -20,15 +20,15 @@ Napisz z adresu e-mail, którym logujesz się do Growli, na **maciek.siadkowski@
 
 ## Co usuwamy
 
-- Twoje konto i ustawienia.
-- Profile dzieci, które utworzysz, razem z ich danymi: pomiarami, kamieniami milowymi, zrobionymi zabawami i notatkami. Profile znikają także u osób, którym je udostępnisz. Aplikacja ostrzega o tym przed usunięciem.
+- Twoje konto, ustawienia oraz zapisane artykuły i zabawy.
+- Profile dzieci, które utworzysz, razem z ich danymi: pomiarami, kamieniami milowymi i zrobionymi zabawami. Profile znikają także u osób, którym je udostępnisz. Aplikacja ostrzega o tym przed usunięciem.
 - Kody zaproszeń, które utworzysz.
 - **Rejestr zgód:** informację, kiedy zaakceptowano regulamin i wyrażono lub wycofano zgodę.
 
 ## Co zostaje
 
 - Z profili dzieci udostępnionych Ci przez inne osoby po prostu znikasz. Wpisy, które do nich dodasz, zostają przy dziecku i znikają razem z jego profilem.
-- **Kopie zapasowe:** w czasie testów beta nie robimy kopii zapasowych.
+- **Kopie zapasowe:** Supabase robi codzienną kopię bazy i trzyma ją najwyżej 7 dni. Dane, które usuniesz, znikają z kopii najpóźniej po tym czasie.
 
 ## Usunięcie danych jednego dziecka bez usuwania konta
 
