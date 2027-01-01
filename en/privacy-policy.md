@@ -65,7 +65,7 @@ We store child data in the EU. Supabase is based in Singapore, so any access fro
 - Invitation codes (code hash, who used it and when): up to 30 days after the code expires, or earlier if you delete the child's profile or the account of the person who created the code. A code works for 48 hours at most. Code attempts: about an hour, as they only serve the attempt limit.
 - **Backups:** Supabase makes a daily backup of the database and keeps it for up to 7 days. Data you delete disappears from the backups within that time at the latest.
 - **Consent register:** while the account exists; deleting the account also deletes the register. Records of consent and withdrawal for a child whose profile was deleted stay until the account is deleted.
-- **Server logs:** up to 90 days.
+- **Server logs:** 7 days in our dashboard. Supabase may keep its own system logs for longer, also outside the EU, and for up to 365 days after our project is closed.
 
 ## Your rights
 

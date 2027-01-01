@@ -65,7 +65,7 @@ Dane dziecka przechowujemy w UE. Supabase ma siedzibę w Singapurze, więc ewent
 - Kody zaproszeń (skrót kodu, kto i kiedy go użył): najwyżej 30 dni od końca ważności kodu, a wcześniej, jeśli usuniesz profil dziecka albo konto osoby, która utworzyła kod. Kod działa najwyżej 48 godzin. Próby wpisania kodu: około godziny, bo służą tylko do limitu prób.
 - **Kopie zapasowe:** Supabase robi codzienną kopię bazy i trzyma ją najwyżej 7 dni. Dane, które usuniesz, znikają z kopii najpóźniej po tym czasie.
 - **Rejestr zgód:** przez czas istnienia konta; usunięcie konta usuwa też rejestr. Wpisy o zgodzie i jej wycofaniu dla dziecka, którego profil usunięto, zostają do usunięcia konta.
-- **Logi serwera:** najwyżej 90 dni.
+- **Logi serwera:** w naszym panelu 7 dni. Supabase może trzymać własne logi systemowe dłużej, także poza UE, a po zamknięciu naszego projektu najwyżej 365 dni.
 
 ## Twoje prawa
 
